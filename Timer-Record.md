@@ -1,0 +1,1 @@
+![](https://github.com/JTJSoftware/transcriber/blob/master/help/html-help/Timer_dialog.png)

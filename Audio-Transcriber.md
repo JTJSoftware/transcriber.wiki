@@ -1,0 +1,1 @@
+Audio Transcriber is a perl/Tk program for splitting audio streams(like an audio tape, radio braodcast, etc) into tracks suitable for burning to cd. Target OS is linux. Requires several perl modules to be installed
